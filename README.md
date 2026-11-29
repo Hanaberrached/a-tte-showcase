@@ -21,3 +21,11 @@ The design challenge is to compare what each route costs in travel time so the g
 I develop the product end to end, from the mobile experience and maps to the API, shared logic and public site.
 
 The mobile app is being finalized. The public site presents the product and its meeting workflow.
+
+## Screenshots
+
+<img src="assets/showcase/search.jpg" alt="Entering sample starting points for a group" width="250">
+
+<img src="assets/showcase/travel-times.jpg" alt="Calculating the meeting area" width="250">
+
+<img src="assets/showcase/meeting-area.jpg" alt="Comparing sample travel times at the proposed meeting point" width="250">
