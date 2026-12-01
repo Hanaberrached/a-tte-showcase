@@ -1,6 +1,6 @@
 # À toute
 
-À toute helps groups find a fair place to meet. Everyone supplies a starting point, the app compares travel times, and the group chooses a nearby venue.
+À toute finds the fairest meeting point for 2 to 6 people in the Paris region from everyone’s real transit time, then suggests places nearby. Each person adds where they leave from, gets told when to go and sees when the others arrive.
 
 [Product preview](https://a-tte.fr/)
 
@@ -20,7 +20,7 @@ The design challenge is to compare what each route costs in travel time so the g
 
 I develop the product end to end, from the mobile experience and maps to the API, shared logic and public site.
 
-The mobile app is being finalized. The public site presents the product and its meeting workflow.
+The public site presents the product and its meeting workflow.
 
 ## Landing
 
@@ -38,7 +38,7 @@ The mobile app is being finalized. The public site presents the product and its 
 
 ## Inside the app
 
-Everyone adds a starting point, picks a time and an envie, and the app computes the fairest spots from each person's real transit time.
+Everyone adds a starting point, picks a time and a mood, and the app computes the fairest spots from each person's real transit time.
 
 <p align="center">
   <img src="assets/screens/app-search-six.webp" width="30%" alt="Adding up to six starting points">
