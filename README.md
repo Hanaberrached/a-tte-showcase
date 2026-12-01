@@ -12,16 +12,16 @@
 
 ## Screenshots
 
-<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
+<p align="center"><img src="assets/screens/atte-landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
 <p align="center">
-  <img src="assets/screens/app-search-six.webp" width="30%" alt="Adding up to six starting points">
-  <img src="assets/screens/app-fairest.webp" width="30%" alt="The fairest spot with each person's travel time">
-  <img src="assets/screens/app-spots.webp" width="30%" alt="24 possible spots on the map">
+  <img src="assets/screens/atte-app-search-six.webp" width="30%" alt="Adding up to six starting points">
+  <img src="assets/screens/atte-app-fairest.webp" width="30%" alt="The fairest spot with each person's travel time">
+  <img src="assets/screens/atte-app-spots.webp" width="30%" alt="24 possible spots on the map">
 </p>
 <p align="center">
-  <img src="assets/screens/app-bars.webp" width="30%" alt="Bars around the chosen spot">
-  <img src="assets/screens/app-place.webp" width="30%" alt="Venue details">
-  <img src="assets/screens/app-plan-top.webp" width="30%" alt="The plan, with when each person should leave">
+  <img src="assets/screens/atte-app-bars.webp" width="30%" alt="Bars around the chosen spot">
+  <img src="assets/screens/atte-app-place.webp" width="30%" alt="Venue details">
+  <img src="assets/screens/atte-app-plan-top.webp" width="30%" alt="The plan, with when each person should leave">
 </p>
 
 <sub>Screenshots come from the Android build of the app in light and dark themes, in English and French, with fictional demo data.</sub>
